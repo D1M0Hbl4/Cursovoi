@@ -1,0 +1,19 @@
+# данные и артефакты экспериментов
+data/
+.office-verify/
+results/sitl/logs/
+results/sitl/px4.log
+*.ulg
+*.log
+
+# временные файлы
+_md_run.cjs
+.~lock.*
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# сборка C++
+cpp/build/
+*.o

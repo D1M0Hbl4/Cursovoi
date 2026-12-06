@@ -1,0 +1,16 @@
+{
+  "output": "otchet-1-1.docx",
+  "source": "otchet-1-1.build.cjs",
+  "skill": "word",
+  "assets": [
+    "results/figures/01_adev_synthetic.png",
+    "results/figures/02_adev_euroc_gyro.png",
+    "results/figures/03_nis_hist.png",
+    "results/figures/04_alpha_calibration.png",
+    "results/figures/05_pfa_vs_noise.png",
+    "results/figures/06_bias_step.png",
+    "results/figures/sitl_gt_compare.png"
+  ],
+  "build": "multitool-node otchet-1-1.build.cjs && multitool-node toc_footer.cjs otchet-1-1.docx",
+  "verify": "multitool-node --skill word verify.cjs otchet-1-1.docx"
+}
