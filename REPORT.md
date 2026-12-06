@@ -313,11 +313,11 @@ def send_position(master, x: float, y: float, z: float, yaw: float = 0.0) -> Non
 5. Allan D. W. Statistics of atomic frequency standards // Proceedings of the IEEE. 1966. Vol. 54, no. 2. P. 221–230.
 6. Bar-Shalom Y., Li X.-R., Kirubarajan T. Estimation with Applications to Tracking and Navigation. New York: Wiley, 2001. 558 p.
 7. El-Sheimy N., Hou H., Niu X. Analysis and Modeling of Inertial Sensors Using Allan Variance // IEEE Transactions on Instrumentation and Measurement. 2008. Vol. 57, no. 1. P. 140–152.
-8. EuRoC MAV Dataset. URL: https://projects.asl.ethz.ch/datasets/doku.php?id=kmavvisualinertialdatasets (дата обращения: 05.12.2026).
+8. EuRoC MAV Dataset. URL: https://projects.asl.ethz.ch/datasets/doku.php?id=kmavvisualinertialdatasets.
 9. Groves P. D. Principles of GNSS, Inertial, and Multisensor Integrated Navigation Systems. 2nd ed. Boston: Artech House, 2013.
 10. IEEE Std 952-2020. IEEE Standard for Specification Format Guide and Test Procedure for Single-Axis Interferometric Fiber Optic Gyros. New York: IEEE, 2020.
 11. Mehra R. K. Approaches to adaptive filtering // IEEE Transactions on Automatic Control. 1972. Vol. 17, no. 5. P. 693–698.
-12. PX4 Autopilot. Using PX4's Navigation Filter (EKF2). URL: https://docs.px4.io/main/en/advanced_config/tuning_the_ecl_ekf.html (дата обращения: 05.12.2026).
-13. PX4-Autopilot: репозиторий исходного кода. URL: https://github.com/PX4/PX4-Autopilot (дата обращения: 05.12.2026).
+12. PX4 Autopilot. Using PX4's Navigation Filter (EKF2). URL: https://docs.px4.io/main/en/advanced_config/tuning_the_ecl_ekf.html.
+13. PX4-Autopilot: репозиторий исходного кода. URL: https://github.com/PX4/PX4-Autopilot.
 14. Riley W. J. Handbook of Frequency Stability Analysis. NIST Special Publication 1065. Boulder: National Institute of Standards and Technology, 2008. 123 p.
 15. Särkkä S. Bayesian Filtering and Smoothing. Cambridge: Cambridge University Press, 2013. 232 p.
